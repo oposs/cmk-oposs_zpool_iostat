@@ -8,11 +8,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### New
-- Each release now also goes to the Checkmk Exchange (exchange.checkmk.com) as a new version of the package "oposs-zpool-iostat". It shows there once Checkmk has reviewed it.
 
 ### Changed
 
 ### Fixed
+
+## 0.5.0 - 2026-12-09
+
+### New
+
+- Each release now also goes to the Checkmk Exchange (exchange.checkmk.com) as a new version of the package "oposs-zpool-iostat". It shows there once Checkmk has reviewed it.
 
 ## 0.4.1 - 2026-11-12
 ### Fixed
